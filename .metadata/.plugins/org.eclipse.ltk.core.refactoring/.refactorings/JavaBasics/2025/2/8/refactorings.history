@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.learn.Sample&apos; to &apos;MultTable&apos;&#x0D;&#x0A;- Original project: &apos;JavaBasics&apos;&#x0D;&#x0A;- Original element: &apos;com.learn.Sample&apos;&#x0D;&#x0A;- Renamed element: &apos;com.learn.MultTable&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Sample&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java&lt;com.learn{Sample.java[Sample" matchStrategy="1" name="MultTable" qualified="false" references="true" similarDeclarations="false" stamp="1739790387415" textual="false" version="1.0"/>
+</session>
